@@ -153,6 +153,9 @@
       }
     }
   },
+  "discourseLoadedPosts": {
+    "message": "保存時に読み込まれていた投稿"
+  },
   "sourceLabel": {
     "message": "出典"
   },
@@ -506,6 +509,9 @@
   },
   "videoNotRead": {
     "message": "この動画を読み取れませんでした。"
+  },
+  "feishuEmbeddedMedia": {
+    "message": "埋め込みメディア"
   },
   "videoSourceLabel": {
     "message": "出典"
